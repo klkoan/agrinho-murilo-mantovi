@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortificação do Agro através do Equilíbrio Sustentável</title>
+    <style>
+        /* Reset e Definições Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background-color: #1b4332;
+            color: #fff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            width: 85%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+        }
+
+        header h1 span {
+            color: #52b788;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #52b788;
+        }
+
+        /* Banner Principal */
+        .hero {
+            background: linear-gradient(rgba(27, 67, 50, 0.75), rgba(45, 106, 79, 0.75)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            height: 450px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+
+        .hero-content h2 {
+            font-size: 2.6rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            max-width: 900px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            font-weight: 300;
+        }
+
+        /* Conteúdo Principal */
+        main {
+            width: 85%;
+            margin: 40px auto;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2.section-title {
+            color: #1b4332;
+            border-bottom: 3px solid #52b788;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+
+        /* Cards de Pilares (Grid Flexível) */
+        .grid-pilares {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid #2d6a4f;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #2d6a4f;
+            margin-bottom: 15px;
+        }
+
+        /* Tabela de Práticas e Impactos */
+        .table-container {
+            overflow-x: auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 15px 20px;
+        }
+
+        th {
+            background-color: #2d6a4f;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9fbf9;
+        }
+
+        tr:hover {
+            background-color: #f1f5f2;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .tag-alta { background-color: #d8f3dc; color: #1b4332; }
+
+        /* Rodapé */
+        footer {
+            background-color: #112a1f;
+            color: #b7c4bf;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 15px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .hero-content h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>Agro<span>Equilíbrio</span></h1>
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#fundamentos">Fundamentos</a>
+                <a href="#estrategias">Estratégias</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Fortificação do Agro através do Equilíbrio Sustentável</h2>
+            <p>Construindo uma produção agrícola robusta, resiliente e perene por meio da harmonia entre o avanço tecnológico e o respeito à natureza.</p>
+        </div>
+    </section>
+
+    <main>
+
+        <section id="sobre">
+            <h2 class="section-title">O Conceito de Fortificação</h2>
+            <p>O grande desafio do agronegócio moderno não é apenas produzir em larga escala, mas garantir que a terra continue fértil e produtiva para as próximas gerações. A <strong>fortificação do agro através do equilíbrio sustentável</strong> propõe a união de tecnologias de ponta com o respeito aos ciclos biológicos. Essa abordagem inteligente gera estabilidade no campo, transformando a preservação do meio ambiente no maior escudo contra crises climáticas e econômicas.</p>
+        </section>
+
+        <section id="fundamentos">
+            <h2 class="section-title">Pilares do Equilíbrio</h2>
+            <div class="grid-pilares">
+                <div class="card">
+                    <h3>Eficiência Ambiental</h3>
+                    <p>Uso racional da água e a preservação do solo através de técnicas naturais e conservação de ecossistemas locais.</p>
+                </div>
+                <div class="card">
+                    <h3>Viabilidade Econômica</h3>
+                    <p>Práticas conscientes reduzem o desperdício, diminuindo a dependência de insumos externos caros e aumentando o lucro.</p>
+                </div>
+                <div class="card">
+                    <h3>Responsabilidade Social</h3>
+                    <p>Valorização das comunidades rurais e do trabalhador do campo, garantindo alimentos saudáveis para toda a sociedade.</p>
+                </div>
+                <div class="card">
+                    <h3>Robustez Climática</h3>
+                    <p>Uso de tecnologias e manejos de solo que protegem a lavoura contra secas severas e picos severos de temperatura.</p>
+                </div>
+                <div class="card">
+                    <h3>Inteligência de Recursos</h3>
+                    <p>Otimização máxima por meio de dados, aplicando recursos exatamente onde e quando a planta necessita.</p>
+                </div>
+                <div class="card">
+                    <h3>Acesso a Mercados</h3>
+                    <p>O cumprimento de boas práticas ambientais abre as portas para exportações exigentes e linhas de créditos verdes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="estrategias">
+            <h2 class="section-title">Estratégias Práticas de Fortalecimento</h2>
+            <p style="margin-bottom: 20px;">Veja abaixo como a fusão entre tecnologia avançada e conservação ecológica cria resultados reais para o produtor:</p>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tecnologia / Prática</th>
+                            <th>Mecanismo de Ação</th>
+                            <th>Impacto no Solo / Água</th>
+                            <th>Retorno Econômico</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Rotação de Culturas</strong></td>
+                            <td>Alternar espécies vegetais na mesma área a cada safra.</td>
+                            <td>Quebra ciclos de pragas e repõe nutrientes de forma natural.</td>
+                            <td><span class="tag tag-alta">Redução de Custos</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agricultura de Precisão</strong></td>
+                            <td>Sensores e drones aplicando insumos em doses exatas por metro quadrado.</td>
+                            <td>Evita a contaminação de lençóis freáticos e o excesso químico.</td>
+                            <td><span class="tag tag-alta">Alta Economia</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bioinsumos e Defensivos Naturais</strong></td>
+                            <td>Utilização de fungos e bactérias benéficas para proteger as plantas.</td>
+                            <td>Preserva a microbiota viva e a saúde biológica da terra.</td>
+                            <td><span class="tag tag-alta">Valorização do Produto</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Manejo Inteligente de Irrigação</strong></td>
+                            <td>Sistemas automatizados de gotejamento guiados pelo clima.</td>
+                            <td>Economia drástica de até 40% de recursos hídricos.</td>
+                            <td><span class="tag tag-alta">Menor Custo de Energia</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sistema Plantio Direto</strong></td>
+                            <td>Semeadura feita diretamente sob a palhada da cultura anterior.</td>
+                            <td>Reduz a erosão do solo e preserva a umidade vital da terra.</td>
+                            <td><span class="tag tag-alta">Estabilidade na Seca</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Integração Lavoura-Pecuária (ILPF)</strong></td>
+                            <td>Consórcio de grãos, gado e árvores na mesma propriedade.</td>
+                            <td>Maximiza o sequestro de carbono e recupera pastagens.</td>
+                            <td><span class="tag tag-alta">Diversificação de Renda</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fortificação do Agro através do Equilíbrio Sustentável.</p>
+        <p>Produtividade hoje, segurança e longevidade amanhã.</p>
+    </footer>
+
+</body>
+</html>
